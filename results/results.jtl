@@ -1,0 +1,6 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1769039041200,817,HTTP Request,200,OK,Thread Group 1-1,text,true,,28741,136,1,1,https://jsonplaceholder.typicode.com/posts,801,0,697
+1769039042068,212,HTTP Request,200,OK,Thread Group 1-2,text,true,,28741,136,1,1,https://jsonplaceholder.typicode.com/posts,207,0,137
+1769039043064,253,HTTP Request,200,OK,Thread Group 1-3,text,true,,28741,136,1,1,https://jsonplaceholder.typicode.com/posts,249,0,172
+1769039044065,230,HTTP Request,200,OK,Thread Group 1-4,text,true,,28741,136,1,1,https://jsonplaceholder.typicode.com/posts,224,0,155
+1769039045047,222,HTTP Request,200,OK,Thread Group 1-5,text,true,,28741,136,1,1,https://jsonplaceholder.typicode.com/posts,217,0,152
