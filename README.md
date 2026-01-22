@@ -23,6 +23,7 @@ Performance testing project using Apache JMeter to execute load tests in both GU
 
 Run the test in non-GUI mode:
 `jmeter -n -t test-plans/basic-load-test.jmx -l results/results.jtl`
+
 Generate HTML report:
 `jmeter -g results/results.jtl -o reports/html-report`
 
